@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FBA - Sports</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-effects"></div>
+
+    <header>
+        <h1 class="logo">FBA</h1>
+    </header>
+
+    <main class="container">
+        <!-- Basket Card -->
+        <div class="card basket" id="btn-basket">
+            <div class="content">
+                <h2>BASKET</h2>
+                <p>Dominez le terrain</p>
+                <button class="action-btn">Explorer</button>
+            </div>
+            <div class="glow"></div>
+        </div>
+
+        <!-- Foot Card -->
+        <div class="card foot" id="btn-foot">
+            <div class="content">
+                <h2>FOOT</h2>
+                <p>Maîtrisez le jeu</p>
+                <button class="action-btn">Explorer</button>
+            </div>
+            <div class="glow"></div>
+        </div>
+
+        <!-- Tennis Card -->
+        <div class="card tennis" id="btn-tennis">
+            <div class="content">
+                <h2>TENNIS</h2>
+                <p>Jeu, Set et Match</p>
+                <button class="action-btn">Explorer</button>
+            </div>
+            <div class="glow"></div>
+        </div>
+
+        <!-- Athlétisme Card -->
+        <div class="card athle" id="btn-athle">
+            <div class="content">
+                <h2>ATHLÉ</h2>
+                <p>Repousse tes limites</p>
+                <button class="action-btn">Explorer</button>
+            </div>
+            <div class="glow"></div>
+        </div>
+
+        <!-- Renfo Card -->
+        <div class="card renfo" id="btn-renfo">
+            <div class="content">
+                <h2>RENFO</h2>
+                <p>Forge ton corps</p>
+                <button class="action-btn">Explorer</button>
+            </div>
+            <div class="glow"></div>
+        </div>
+
+        <!-- Boxe Card -->
+        <div class="card boxe" id="btn-boxe">
+            <div class="content">
+                <h2>BOXE</h2>
+                <p>L'art du combat</p>
+                <button class="action-btn">Explorer</button>
+            </div>
+            <div class="glow"></div>
+        </div>
+    </main>
+
+    <!-- Modal for Programs -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <h2 class="modal-title" id="modal-title">Programmes</h2>
+
+            <!-- BASKET SECTION -->
+            <div id="basket-section" class="sport-section">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="general">Général</button>
+                    <button class="tab-btn" data-tab="dunk">🔥 Dunk</button>
+                    <button class="tab-btn" data-tab="shoot">🎯 Shoot 3pts</button>
+                    <button class="tab-btn" data-tab="dribble">🌀 Dribble</button>
+                    <button class="tab-btn" data-tab="finition">💪 Finition</button>
+                    <button class="tab-btn" data-tab="weak-hand">🏀 Main Faible</button>
+                </div>
+
+                <!-- TAB: GENERAL -->
+                <div id="general" class="tab-content active">
+                    <div class="programs-grid">
+                        <!-- Beginner -->
+                        <div class="program-card beginner">
+                            <h3>🗡️ RANG E</h3>
+                            <div class="meta">
+                                <span>2-3 séances/sem</span>
+                                <span>60 min</span>
+                            </div>
+                            <ul>
+                                <li><strong>Échauffement (10')</strong>: Course, Mobilité</li>
+                                <li><strong>Technique (30')</strong>: Dribble, Passes, Lay-up, Tirs proches</li>
+                                <li><strong>Renforcement (10')</strong>: Squats, Pompes, Gainage</li>
+                                <li><strong>Calme (10')</strong>: Étirements</li>
+                            </ul>
+                        </div>
+
+                        <!-- Amateur -->
+                        <div class="program-card amateur">
+                            <h3>⚔️ RANG A</h3>
+                            <div class="meta">
+                                <span>3-4 séances/sem</span>
+                                <span>1h15</span>
+                            </div>
+                            <ul>
+                                <li><strong>Échauffement (15')</strong>: Dynamique, Appuis</li>
+                                <li><strong>Technique (40')</strong>: Cross, Spin, Tirs course/dribble</li>
+                                <li><strong>Physique (15')</strong>: Sprints, Explosivité</li>
+                                <li><strong>Étirements (5')</strong></li>
+                            </ul>
+                        </div>
+
+                        <!-- Pro -->
+                        <div class="program-card pro">
+                            <h3>☠️ MONARQUE</h3>
+                            <div class="meta">
+                                <span>5-6 séances/sem</span>
+                                <span>1h30</span>
+                            </div>
+                            <ul>
+                                <li><strong>Warm-up Pro (20')</strong>: Activation, Élastiques</li>
+                                <li><strong>Intensif (50')</strong>: Pression, Écrans, Finition contact</li>
+                                <li><strong>Physique (20')</strong>: Plyométrie, Sprints</li>
+                                <li><strong>Match (10')</strong>: 3v3 / 5v5</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: DUNK -->
+                <div id="dunk" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card beginner">
+                            <h3>🗡️ RANG E</h3>
+                            <div class="meta"><span>2-3 séances/sem</span><span>Détente & Coord.</span></div>
+                            <ul>
+                                <li><strong>Sauts (4x8)</strong>: Verticaux</li>
+                                <li><strong>Renfo (4x12)</strong>: Squats poids corps</li>
+                                <li><strong>Explosivité</strong>: Montées genoux</li>
+                                <li><strong>Impulsion</strong>: 1 pied / 2 pieds</li>
+                                <li><strong>Pratique</strong>: Dunk sur panier bas</li>
+                            </ul>
+                        </div>
+                        <div class="program-card amateur">
+                            <h3>⚔️ RANG A</h3>
+                            <div class="meta"><span>3-4 séances/sem</span><span>Puissance</span></div>
+                            <ul>
+                                <li><strong>Mixte (4x6)</strong>: Squats + Sauts</li>
+                                <li><strong>Plyo</strong>: Box jumps</li>
+                                <li><strong>Force</strong>: Fentes explosives</li>
+                                <li><strong>Vitesse</strong>: Sprints courts</li>
+                                <li><strong>Dunk</strong>: Avec ballon léger</li>
+                            </ul>
+                        </div>
+                        <div class="program-card pro">
+                            <h3>☠️ MONARQUE</h3>
+                            <div class="meta"><span>4-5 séances/sem</span><span>Dunk Match</span></div>
+                            <ul>
+                                <li><strong>Plyométrie</strong>: Avancée</li>
+                                <li><strong>Force</strong>: Squats lourds</li>
+                                <li><strong>Spécifique</strong>: Dunks avec contact</li>
+                                <li><strong>Enchaînement</strong>: Dribble → Dunk</li>
+                                <li><strong>Mental</strong>: Travail sous fatigue</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: SHOOT -->
+                <div id="shoot" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card beginner">
+                            <h3>🗡️ RANG E</h3>
+                            <div class="meta"><span>Gestuelle</span><span>Précision</span></div>
+                            <ul>
+                                <li><strong>Base</strong>: Placement pieds & Forme</li>
+                                <li><strong>Volume</strong>: 100 tirs proches</li>
+                                <li><strong>Distance</strong>: Progression vers 3 pts</li>
+                                <li><strong>Type</strong>: Tir statique</li>
+                            </ul>
+                        </div>
+                        <div class="program-card amateur">
+                            <h3>⚔️ RANG A</h3>
+                            <div class="meta"><span>Régularité</span><span>Vitesse</span></div>
+                            <ul>
+                                <li><strong>Volume</strong>: 150 tirs à 3 points</li>
+                                <li><strong>Situations</strong>: Après passe & dribble</li>
+                                <li><strong>Mouvement</strong>: Sortie de course</li>
+                                <li><strong>Focus</strong>: Travail du rythme</li>
+                            </ul>
+                        </div>
+                        <div class="program-card pro">
+                            <h3>☠️ MONARQUE</h3>
+                            <div class="meta"><span>Match</span><span>200+ tirs</span></div>
+                            <ul>
+                                <li><strong>Complexe</strong>: Tir après écran</li>
+                                <li><strong>Dynamique</strong>: Tir en mouvement</li>
+                                <li><strong>Pression</strong>: Tir contesté</li>
+                                <li><strong>Condition</strong>: Fin de match (fatigue)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: DRIBBLE -->
+                <div id="dribble" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card beginner">
+                            <h3>🗡️ RANG E</h3>
+                            <div class="meta"><span>Contrôle</span><span>Bases</span></div>
+                            <ul>
+                                <li><strong>Main faible</strong>: Dribble intensif</li>
+                                <li><strong>Moves</strong>: Cross simple</li>
+                                <li><strong>Sécurité</strong>: Protection de balle</li>
+                                <li><strong>Vitesse</strong>: Changement de rythme</li>
+                            </ul>
+                        </div>
+                        <div class="program-card amateur">
+                            <h3>⚔️ RANG A</h3>
+                            <div class="meta"><span>Création</span><span>1v1</span></div>
+                            <ul>
+                                <li><strong>Combo</strong>: Cross + Hesitation</li>
+                                <li><strong>Spécial</strong>: Spin move</li>
+                                <li><strong>Finition</strong>: Eurostep & Reverse</li>
+                            </ul>
+                        </div>
+                        <div class="program-card pro">
+                            <h3>☠️ MONARQUE</h3>
+                            <div class="meta"><span>Élite</span><span>Iso</span></div>
+                            <ul>
+                                <li><strong>Signature</strong>: Step-back & Fadeaway</li>
+                                <li><strong>Fluidité</strong>: Combo moves</li>
+                                <li><strong>IQ</strong>: Lecture de défense</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: FINITION -->
+                <div id="finition" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card beginner">
+                            <h3>🗡️ RANG E</h3>
+                            <div class="meta"><span>Fondamentaux</span></div>
+                            <ul>
+                                <li><strong>Lay-up</strong>: Droite / Gauche</li>
+                                <li><strong>Focus</strong>: Main faible</li>
+                                <li><strong>Technique</strong>: Timing</li>
+                            </ul>
+                        </div>
+                        <div class="program-card amateur">
+                            <h3>⚔️ RANG A</h3>
+                            <div class="meta"><span>Variété</span></div>
+                            <ul>
+                                <li><strong>Moves</strong>: Eurostep, Reverse</li>
+                                <li><strong>Contact</strong>: Finition après contact léger</li>
+                            </ul>
+                        </div>
+                        <div class="program-card pro">
+                            <h3>☠️ MONARQUE</h3>
+                            <div class="meta"><span>Domination</span></div>
+                            <ul>
+                                <li><strong>Contact</strong>: Finition forte / And-1</li>
+                                <li><strong>Aérien</strong>: Finition en extension</li>
+                                <li><strong>IQ</strong>: Lecture du contre</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: WEAK HAND -->
+                <div id="weak-hand" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card beginner">
+                            <h3>🗡️ RANG E</h3>
+                            <div class="meta"><span>3 séances/sem</span><span>45-60 min</span></div>
+                            <ul>
+                                <li><strong>Dribble (3x30s)</strong>: Bas, Marche, Protection</li>
+                                <li><strong>Passe</strong>: Mur, Une main (courte)</li>
+                                <li><strong>Finition</strong>: Lay-up, Tirs proches (Main faible)</li>
+                                <li><strong>Règle</strong>: 100% Main faible</li>
+                            </ul>
+                        </div>
+                        <div class="program-card amateur">
+                            <h3>⚔️ RANG A</h3>
+                            <div class="meta"><span>3-4 séances</span><span>1h-1h15</span></div>
+                            <ul>
+                                <li><strong>Dribble</strong>: Cross, Dos, Spin, Hesitation</li>
+                                <li><strong>Tir</strong>: Mi-distance, Après dribble/passe</li>
+                                <li><strong>Finition</strong>: Eurostep, Reverse (Main faible)</li>
+                                <li><strong>Focus</strong>: Limitation main forte</li>
+                            </ul>
+                        </div>
+                        <div class="program-card pro">
+                            <h3>☠️ MONARQUE</h3>
+                            <div class="meta"><span>4-5 séances</span><span>1h15-1h30</span></div>
+                            <ul>
+                                <li><strong>Skills</strong>: Combo, Step-back, Pull-up</li>
+                                <li><strong>Finition</strong>: Contact, Extension, Floaters</li>
+                                <li><strong>Match 1v1</strong>: Obligation main faible</li>
+                                <li><strong>Mental</strong>: Fin de match</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FOOT SECTION -->
+            <div id="foot-section" class="sport-section" style="display: none;">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="foot-weak">👟 Pied Faible</button>
+                    <button class="tab-btn" data-tab="foot-strike">🎯 Frappe</button>
+                    <button class="tab-btn" data-tab="foot-dribble">🌀 Dribble</button>
+                    <button class="tab-btn" data-tab="foot-speed">🚀 Vitesse</button>
+                    <button class="tab-btn" data-tab="foot-vision">🧠 Vision</button>
+                </div>
+
+                <!-- Foot: WEAK FOOT -->
+                <div id="foot-weak" class="tab-content active">
+                    <div class="programs-grid">
+                        <div class="program-card rang-e-foot">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Bases</span><span>Confiance</span></div>
+                            <ul>
+                                <li><strong>Conduite</strong>: Pied faible</li>
+                                <li><strong>Passe</strong>: Courtes (Mur)</li>
+                                <li><strong>Contrôle</strong>: Simple</li>
+                                <li><strong>Tir</strong>: Proche du but</li>
+                                <li><strong>Rythme</strong>: Lent & contrôlé</li>
+                            </ul>
+                        </div>
+                        <div class="program-card rang-a-foot">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Efficacité</span><span>Régularité</span></div>
+                            <ul>
+                                <li><strong>Passe</strong>: Longues</li>
+                                <li><strong>Centre</strong>: Pied faible</li>
+                                <li><strong>Tir</strong>: En course</li>
+                                <li><strong>Technique</strong>: Contrôle orienté</li>
+                                <li><strong>Dribble</strong>: Simple</li>
+                            </ul>
+                        </div>
+                        <div class="program-card monarque-foot">
+                            <h3>🔴 MONARQUE</h3>
+                            <div class="meta"><span>Maîtrise</span><span>Match</span></div>
+                            <ul>
+                                <li><strong>Frappe</strong>: Sous pression</li>
+                                <li><strong>Centre</strong>: En mouvement</li>
+                                <li><strong>Jeu</strong>: Une touche</li>
+                                <li><strong>Finition</strong>: Situation réelle</li>
+                                <li><strong>Intensité</strong>: Haute</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foot: STRIKE -->
+                <div id="foot-strike" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card rang-e-foot">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Technique</span></div>
+                            <ul>
+                                <li><strong>Base</strong>: Placement pied d'appui</li>
+                                <li><strong>Type</strong>: Frappes statiques</li>
+                                <li><strong>Focus</strong>: Précision > Puissance</li>
+                            </ul>
+                        </div>
+                        <div class="program-card rang-a-foot">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Dynamique</span></div>
+                            <ul>
+                                <li><strong>Mouvement</strong>: Frappes en course</li>
+                                <li><strong>Variété</strong>: Demi-volées</li>
+                                <li><strong>Surface</strong>: Plat / Cou-de-pied</li>
+                            </ul>
+                        </div>
+                        <div class="program-card monarque-foot">
+                            <h3>🔴 MONARQUE</h3>
+                            <div class="meta"><span>Buteur</span></div>
+                            <ul>
+                                <li><strong>Mental</strong>: Sous pression</li>
+                                <li><strong>Difficile</strong>: Angle fermé</li>
+                                <li><strong>Solo</strong>: Après dribble</li>
+                                <li><strong>Réflexe</strong>: Finition rapide</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foot: DRIBBLE -->
+                <div id="foot-dribble" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card rang-e-foot">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Conduite</span></div>
+                            <ul>
+                                <li><strong>Base</strong>: Conduite de balle</li>
+                                <li><strong>Move</strong>: Crochets simples</li>
+                                <li><strong>Vitesse</strong>: Changement de rythme</li>
+                            </ul>
+                        </div>
+                        <div class="program-card rang-a-foot">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Elimination</span></div>
+                            <ul>
+                                <li><strong>Tech</strong>: Double contact</li>
+                                <li><strong>Style</strong>: Passement de jambes</li>
+                                <li><strong>Tromperie</strong>: Feintes de corps</li>
+                            </ul>
+                        </div>
+                        <div class="program-card monarque-foot">
+                            <h3>🔴 MONARQUE</h3>
+                            <div class="meta"><span>Duel</span></div>
+                            <ul>
+                                <li><strong>Versus</strong>: 1v1 intensif</li>
+                                <li><strong>Zone</strong>: Espace réduit</li>
+                                <li><strong>Combo</strong>: Enchaînements complexes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foot: SPEED -->
+                <div id="foot-speed" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card rang-e-foot">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Coordination</span></div>
+                            <ul>
+                                <li><strong>Base</strong>: Coordination</li>
+                                <li><strong>Vitesse</strong>: Accélérations courtes</li>
+                            </ul>
+                        </div>
+                        <div class="program-card rang-a-foot">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Puissance</span></div>
+                            <ul>
+                                <li><strong>Sprint</strong>: 20-30 mètres</li>
+                                <li><strong>Agilité</strong>: Changements de direction</li>
+                            </ul>
+                        </div>
+                        <div class="program-card monarque-foot">
+                            <h3>🔴 MONARQUE</h3>
+                            <div class="meta"><span>Explosivité</span></div>
+                            <ul>
+                                <li><strong>Volume</strong>: Sprints répétés</li>
+                                <li><strong>Réaction</strong>: Démarrages</li>
+                                <li><strong>Mental</strong>: Travail sous fatigue</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foot: VISION -->
+                <div id="foot-vision" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card rang-e-foot">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Information</span></div>
+                            <ul>
+                                <li><strong>Base</strong>: Contrôle + Passe</li>
+                                <li><strong>Corps</strong>: Orientation</li>
+                            </ul>
+                        </div>
+                        <div class="program-card rang-a-foot">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Vitesse jeu</span></div>
+                            <ul>
+                                <li><strong>Fluidité</strong>: Jeu une touche</li>
+                                <li><strong>Scanner</strong>: Prise d'info</li>
+                            </ul>
+                        </div>
+                        <div class="program-card monarque-foot">
+                            <h3>🔴 MONARQUE</h3>
+                            <div class="meta"><span>Maestro</span></div>
+                            <ul>
+                                <li><strong>Tactique</strong>: Lecture avancée</li>
+                                <li><strong>Mental</strong>: Jeu sous pression</li>
+                                <li><strong>Clutch</strong>: Décision rapide</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- TENNIS SECTION -->
+            <div id="tennis-section" class="sport-section" style="display: none;">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="tennis-general">🎾 Performance</button>
+                </div>
+
+                <div id="tennis-general" class="tab-content active">
+                    <div class="programs-grid">
+                        <div class="program-card beginner">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Bases</span></div>
+                            <ul>
+                                <li>Prise de raquette</li>
+                                <li>Coup droit statique</li>
+                                <li>Revers simple</li>
+                                <li>Échanges courts</li>
+                                <li>Déplacements latéraux</li>
+                            </ul>
+                        </div>
+                        <div class="program-card amateur">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Intensité</span></div>
+                            <ul>
+                                <li>Coup droit en mouvement</li>
+                                <li>Revers lifté / slicé</li>
+                                <li>Service de base</li>
+                                <li>Enchaînement frappe + déplacement</li>
+                                <li>Prise d’initiative</li>
+                            </ul>
+                        </div>
+                        <div class="program-card pro">
+                            <h3>🔴 MONARQUE</h3>
+                            <div class="meta"><span>Domination</span></div>
+                            <ul>
+                                <li>Service puissant et varié</li>
+                                <li>Retour de service</li>
+                                <li>Jeu au filet</li>
+                                <li>Enchaînements offensifs</li>
+                                <li>Lecture tactique de l’adversaire</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ATHLETISME SECTION -->
+            <div id="athle-section" class="sport-section" style="display: none;">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="athle-general">🏃‍♂️ Performance</button>
+                </div>
+
+                <div id="athle-general" class="tab-content active">
+                    <div class="programs-grid">
+                        <div class="program-card beginner">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Coordination</span></div>
+                            <ul>
+                                <li>Technique de course</li>
+                                <li>Accélérations courtes</li>
+                                <li>Coordination bras/jambes</li>
+                                <li>Endurance légère</li>
+                            </ul>
+                        </div>
+                        <div class="program-card amateur">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Explosivité</span></div>
+                            <ul>
+                                <li>Sprints 30–60 m</li>
+                                <li>Travail de fréquence</li>
+                                <li>Sauts (détente)</li>
+                                <li>Changement de rythme</li>
+                            </ul>
+                        </div>
+                        <div class="program-card pro">
+                            <h3>🔴 MONARQUE</h3>
+                            <div class="meta"><span>Élite</span></div>
+                            <ul>
+                                <li>Sprints répétés</li>
+                                <li>Démarrages réactionnels</li>
+                                <li>Plyométrie avancée</li>
+                                <li>Travail sous fatigue</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RENFORCEMENT SECTION -->
+            <div id="renfo-section" class="sport-section" style="display: none;">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="renfo-force">💪 Force</button>
+                    <button class="tab-btn" data-tab="renfo-explosivite">⚡ Explosivité</button>
+                    <button class="tab-btn" data-tab="renfo-endurance">🔥 Endurance</button>
+                    <button class="tab-btn" data-tab="renfo-core">🛡️ Prévention</button>
+                </div>
+
+                <!-- Renfo: FORCE -->
+                <div id="renfo-force" class="tab-content active">
+                    <div class="programs-grid">
+                        <div class="program-card beginner">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Fondations</span></div>
+                            <ul>
+                                <li>Squats</li>
+                                <li>Pompes</li>
+                                <li>Gainage</li>
+                                <li>Fentes</li>
+                            </ul>
+                        </div>
+                        <div class="program-card amateur">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Puissance</span></div>
+                            <ul>
+                                <li>Squats sautés</li>
+                                <li>Pompes explosives</li>
+                                <li>Tractions</li>
+                                <li>Gainage dynamique</li>
+                            </ul>
+                        </div>
+                        <div class="program-card pro">
+                            <h3>🔴 MONARQUE</h3>
+                            <div class="meta"><span>Force Max</span></div>
+                            <ul>
+                                <li>Squats lourds / pistol squats</li>
+                                <li>Pompes pliométriques</li>
+                                <li>Tractions lestées</li>
+                                <li>Gainage sous charge</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Renfo: EXPLOSIVITÉ -->
+                <div id="renfo-explosivite" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card beginner">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Coordination</span></div>
+                            <ul>
+                                <li>Sauts verticaux</li>
+                                <li>Montées de genoux</li>
+                                <li>Coordination</li>
+                            </ul>
+                        </div>
+                        <div class="program-card amateur">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Impulsion</span></div>
+                            <ul>
+                                <li>Box jumps</li>
+                                <li>Squat jumps</li>
+                                <li>Burpees</li>
+                            </ul>
+                        </div>
+                        <div class="program-card pro">
+                            <h3>🔴 MONARQUE</h3>
+                            <div class="meta"><span>Élite</span></div>
+                            <ul>
+                                <li>Plyométrie avancée</li>
+                                <li>Sprints en côte</li>
+                                <li>Enchaînements explosifs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Renfo: ENDURANCE -->
+                <div id="renfo-endurance" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card beginner">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Volume</span></div>
+                            <ul>
+                                <li>Circuit simple</li>
+                                <li>Temps long, repos court</li>
+                            </ul>
+                        </div>
+                        <div class="program-card amateur">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Intensité</span></div>
+                            <ul>
+                                <li>Circuits intensifs</li>
+                                <li>Supersets</li>
+                            </ul>
+                        </div>
+                        <div class="program-card pro">
+                            <h3>🔴 MONARQUE</h3>
+                            <div class="meta"><span>Mental</span></div>
+                            <ul>
+                                <li>HIIT</li>
+                                <li>Travail sous fatigue extrême</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Renfo: CORE -->
+                <div id="renfo-core" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card beginner">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Stabilité</span></div>
+                            <ul>
+                                <li>Gainage frontal</li>
+                                <li>Mobilité</li>
+                            </ul>
+                        </div>
+                        <div class="program-card amateur">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Dynamique</span></div>
+                            <ul>
+                                <li>Gainage dynamique</li>
+                                <li>Équilibre</li>
+                            </ul>
+                        </div>
+                        <div class="program-card pro">
+                            <h3>🔴 MONARQUE</h3>
+                            <div class="meta"><span>Blindé</span></div>
+                            <ul>
+                                <li>Core sous charge</li>
+                                <li>Stabilité extrême</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOXE SECTION -->
+            <div id="boxe-section" class="sport-section" style="display: none;">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="boxe-anglaise">🥊 Anglaise</button>
+                    <button class="tab-btn" data-tab="boxe-francaise">🦶 Savate</button>
+                    <button class="tab-btn" data-tab="boxe-muay">🇹🇭 Muay Thaï</button>
+                </div>
+
+                <!-- Boxe: ANGLAISE -->
+                <div id="boxe-anglaise" class="tab-content active">
+                    <div class="programs-grid">
+                        <div class="program-card rang-e-boxe">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>École</span><span>Débutant</span></div>
+                            <ul>
+                                <li><strong>Garde</strong>: Posture de base</li>
+                                <li><strong>Déplacements</strong>: Mouvement fluide</li>
+                                <li><strong>Coups</strong>: Jab / Cross</li>
+                                <li><strong>Enchaînements</strong>: Simples</li>
+                                <li><strong>Défense</strong>: Basique</li>
+                                <li><strong>Note</strong>: Pas ou peu de sparring</li>
+                            </ul>
+                        </div>
+                        <div class="program-card rang-a-boxe">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Confirmé</span><span>Compétition</span></div>
+                            <ul>
+                                <li><strong>Combinaisons</strong>: Complexes</li>
+                                <li><strong>Technique</strong>: Feintes, contres</li>
+                                <li><strong>Ring</strong>: Gestion de l'espace</li>
+                                <li><strong>Pratique</strong>: Sparring régulier</li>
+                                <li><strong>Mental</strong>: Stratégie de combat</li>
+                            </ul>
+                        </div>
+                        <div class="program-card monarque-boxe">
+                            <h3>⚫ MONARQUE</h3>
+                            <div class="meta"><span>Élite</span><span>Dominant</span></div>
+                            <ul>
+                                <li><strong>Niveau</strong>: Très haut niveau technique</li>
+                                <li><strong>Lecture</strong>: Parfaite de l’adversaire</li>
+                                <li><strong>Gestion</strong>: Rythme et rounds</li>
+                                <li><strong>Style</strong>: Pression constante</li>
+                                <li><strong>Objectif</strong>: Dominer et imposer son style</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Boxe: FRANÇAISE (SAVATE) -->
+                <div id="boxe-francaise" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card rang-e-boxe">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Technique</span><span>Éducatif</span></div>
+                            <ul>
+                                <li><strong>Coups</strong>: Fouetté, Chassé</li>
+                                <li><strong>Coordination</strong>: Pied/poing</li>
+                                <li><strong>Déplacements</strong>: Simples</li>
+                                <li><strong>Pratique</strong>: Assauts éducatifs</li>
+                                <li><strong>Objectif</strong>: Propreté technique</li>
+                            </ul>
+                        </div>
+                        <div class="program-card rang-a-boxe">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Compétitif</span><span>Contrôle</span></div>
+                            <ul>
+                                <li><strong>Technique</strong>: Revers, feintes</li>
+                                <li><strong>Enchaînements</strong>: Rapides</li>
+                                <li><strong>Gestion</strong>: Distance / timing</li>
+                                <li><strong>Pratique</strong>: Assauts compétitifs</li>
+                                <li><strong>Objectif</strong>: Contrôle du score</li>
+                            </ul>
+                        </div>
+                        <div class="program-card monarque-boxe">
+                            <h3>⚫ MONARQUE</h3>
+                            <div class="meta"><span>Élite</span><span>Précision</span></div>
+                            <ul>
+                                <li><strong>Maîtrise</strong>: Totale des touches</li>
+                                <li><strong>Tactique</strong>: Lecture avancée</li>
+                                <li><strong>Précision</strong>: Extrême</li>
+                                <li><strong>Dominance</strong>: Domination en assaut</li>
+                                <li><strong>Objectif</strong>: Élite technique</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Boxe: MUAY THAÏ -->
+                <div id="boxe-muay" class="tab-content">
+                    <div class="programs-grid">
+                        <div class="program-card rang-e-boxe">
+                            <h3>🟢 RANG E</h3>
+                            <div class="meta"><span>Endurcissement</span><span>Bases</span></div>
+                            <ul>
+                                <li><strong>Kicks</strong>: Low kick</li>
+                                <li><strong>Corps à corps</strong>: Genoux de base</li>
+                                <li><strong>Postule</strong>: Garde muay thaï</li>
+                                <li><strong>Physique</strong>: Condition physique</li>
+                            </ul>
+                        </div>
+                        <div class="program-card rang-a-boxe">
+                            <h3>🔵 RANG A</h3>
+                            <div class="meta"><span>Efficacité</span><span>Combat</span></div>
+                            <ul>
+                                <li><strong>Kicks</strong>: Middle kick puissant</li>
+                                <li><strong>Armes</strong>: Coudes autorisés</li>
+                                <li><strong>Grappling</strong>: Clinch efficace</li>
+                                <li><strong>Combinaisons</strong>: Complètes</li>
+                            </ul>
+                        </div>
+                        <div class="program-card monarque-boxe">
+                            <h3>⚫ MONARQUE</h3>
+                            <div class="meta"><span>Professionnel</span><span>Létal</span></div>
+                            <ul>
+                                <li><strong>Clinch</strong>: Dominant</li>
+                                <li><strong>Gestion</strong>: Dégâts</li>
+                                <li><strong>Style</strong>: Pression constante</li>
+                                <li><strong>Niveau</strong>: Combats professionnels</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div> <!-- End modal-content -->
+    </div> <!-- End modal-overlay -->
+
+    <!-- Content Viewer Modal -->
+    <div id="content-viewer-overlay" class="viewer-overlay">
+        <div class="viewer-content">
+            <button class="close-viewer">&times;</button>
+            <h2 id="viewer-title">Titre de l'exercice</h2>
+            <div class="video-placeholder">
+                <div class="play-icon">▶</div>
+                <p>Vidéo indisponible (Placeholder)</p>
+            </div>
+            <div class="description-placeholder">
+                <h3>Programme détaillé</h3>
+                <p>Le contenu détaillé de cet exercice sera affiché ici. Suivez les instructions techniques pour
+                    maximiser vos résultats.</p>
+                <button class="start-exo-btn">Commencer l'exercice</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
